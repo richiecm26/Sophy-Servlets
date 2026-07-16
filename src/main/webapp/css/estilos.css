@@ -1,0 +1,523 @@
+
+/*============== General ==============*/
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background-color:#F5F8FF;
+    color:#343A40;
+}
+
+h1{
+    font-size:40px;
+    font-weight:700;
+    color:#5271FF;
+}
+
+h2{
+    font-size:26px;
+    font-weight:600;
+    color:#5271FF;
+}
+
+h3{
+    font-size:20px;
+    font-weight:500;
+}
+
+p{
+    font-size:16px;
+}
+
+/*============== Barra de Navegacion ==============*/
+
+.navbar{
+    background:linear-gradient(90deg,#37B5FF,#5271FF,#8256FF);
+    box-shadow:0 4px 12px rgba(0,0,0,.15);
+}
+
+.navbar-brand{
+    color:white !important;
+    font-size:30px;
+    font-weight:700;
+}
+
+.nav-link{
+    color:white !important;
+    font-weight:500;
+}
+
+/*============== tarjetas  ==============*/
+
+.card{
+    border:none;
+    border-radius:18px;
+    box-shadow:0 5px 18px rgba(0,0,0,.08);
+}
+
+.card-header{
+    background:white;
+    border:none;
+    border-radius:18px 18px 0 0 !important;
+}
+
+/*============== Botones ==============*/
+
+.btn-primary{
+    background:#5271FF;
+    border:none;
+    border-radius:12px;
+    font-weight:600;
+}
+
+.btn-primary:hover{
+    background:#37B5FF;
+}
+
+.btn-success{
+    background:#37B5FF;
+    border:none;
+    border-radius:12px;
+}
+
+.btn-success:hover{
+    background:#5271FF;
+}
+
+.btn-warning{
+    background:#8256FF;
+    color:white;
+    border:none;
+    border-radius:12px;
+}
+
+.btn-warning:hover{
+    color:white;
+    background:#6A43E6;
+}
+
+.btn-danger{
+    border-radius:12px;
+}
+
+.btn{
+    padding:10px 20px;
+}
+
+/*============== Ingresos  ==============*/
+
+.form-control{
+    border-radius:10px;
+    border:1px solid #CED4DA;
+}
+
+.form-control:focus{
+    border-color:#5271FF;
+    box-shadow:0 0 0 .2rem rgba(82,113,255,.25);
+}
+
+/*============== Tablas ==============*/
+
+.table{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+}
+
+.table thead{
+    background:#5271FF;
+    color:white;
+}
+
+.table th{
+    border:none;
+    text-align:center;
+}
+
+.table td{
+    vertical-align:middle;
+    text-align:center;
+}
+
+/*============== Titulos  ==============*/
+
+.section-title{
+    color:#5271FF;
+    font-weight:700;
+    margin-bottom:25px;
+}
+
+/*============== Seccion accion ==============*/
+
+#actions{
+    background:#F5F8FF;
+}
+
+#actions .btn{
+    width:100%;
+}
+
+/*============== Pie de Pagina ==============*/
+
+footer{
+    background:#5271FF;
+    color:white;
+    padding:20px;
+    margin-top:40px;
+}
+
+/*============== Modales ==============*/
+
+.modal-header{
+    background:#5271FF;
+    color:white;
+}
+
+.modal-title{
+    font-weight:600;
+}
+
+.modal-content{
+    border-radius:15px;
+}
+
+/*============== Iconos ==============*/
+
+.fa-edit{
+    color:#5271FF;
+}
+
+.fa-trash{
+    color:#DC3545;
+}
+
+.fa-plus{
+    color:white;
+}
+
+/*============== RESPONSIVE ==============*/
+
+@media(max-width:768px){
+
+    h1{
+        font-size:30px;
+    }
+
+    h2{
+        font-size:22px;
+    }
+
+    .btn{
+        margin-bottom:10px;
+    }
+
+    .table{
+        font-size:14px;
+    }
+
+}
+
+/*==================================================
+                    Encabezado
+==================================================*/
+
+#main-header{
+
+    background: linear-gradient(
+            90deg,
+            #37B5FF,
+            #5271FF,
+            #8256FF);
+
+    color: white;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,.18);
+
+}
+
+.logo{
+
+    width:120px;
+    margin-right:20px;
+    height:auto;
+
+}
+
+#main-header h1{
+
+    color:white;
+
+    font-size:40px;
+
+    font-weight:700;
+
+    margin:0;
+
+}
+
+#main-header p{
+
+    color:white;
+
+    font-size:17px;
+
+    margin:0;
+
+    opacity:.95;
+
+}
+
+#main-header small{
+
+    color:white;
+
+    font-size:15px;
+
+}
+
+#main-header i{
+
+    margin-right:8px;
+
+}
+
+/*==================================================
+                Encabezado Responsive
+==================================================*/
+
+@media (max-width:768px){
+
+    .logo{
+
+        width:70px;
+
+        margin-bottom:15px;
+
+    }
+
+    #main-header{
+
+        text-align:center;
+
+    }
+
+    #main-header h1{
+
+        font-size:30px;
+
+    }
+
+    #main-header p{
+
+        font-size:15px;
+
+    }
+
+}
+
+/*==================================================
+                Panel cliente
+==================================================*/
+
+#cliente-panel{
+
+    margin-top:35px;
+
+}
+
+.panel-title{
+
+    font-size:34px;
+
+    color:#2563EB;
+
+    font-weight:700;
+
+}
+
+.panel-subtitle{
+
+    color:#6B7280;
+
+    margin-bottom:20px;
+
+}
+
+#cliente-panel .card{
+
+    border:none;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.acciones-panel{
+
+    border-left:1px solid #E5E7EB;
+
+    padding-left:30px;
+
+    height:100%;
+
+}
+
+.acciones-panel h4{
+
+    margin-bottom:25px;
+
+}
+
+.acciones-panel .btn{
+
+    border-radius:12px;
+
+    padding:12px;
+
+    font-weight:600;
+
+}
+
+/*==================================================
+                    Formularios
+==================================================*/
+
+#cliente-panel label{
+
+    font-size:15px;
+
+    font-weight:600;
+
+    color:#324A7A;
+
+    margin-bottom:8px;
+
+}
+
+#cliente-panel .form-control{
+
+    height:48px;
+
+    border-radius:12px;
+
+    border:1px solid #D6DCE5;
+
+    box-shadow:none;
+
+}
+
+#cliente-panel .form-control:focus{
+
+    border-color:#5271FF;
+
+    box-shadow:0 0 0 .2rem rgba(82,113,255,.20);
+
+}
+
+#cliente-panel .form-group{
+
+    margin-bottom:22px;
+
+}
+
+#cliente-panel h4{
+
+    color:#5271FF;
+
+    font-weight:600;
+
+    margin-bottom:25px;
+
+}
+
+/*==================================================
+               Listado Cliente
+==================================================*/
+
+#listado-clientes{
+
+    margin-top:35px;
+
+}
+
+#listado-clientes .card{
+
+    border:none;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+#listado-clientes table{
+
+    margin-top:20px;
+
+}
+
+#listado-clientes thead{
+
+    background:#5271FF;
+
+    color:white;
+
+}
+
+#listado-clientes th{
+
+    text-align:center;
+
+    border:none;
+
+}
+
+#listado-clientes td{
+
+    text-align:center;
+
+    vertical-align:middle;
+
+}
+
+#listado-clientes .btn{
+
+    border-radius:8px;
+
+    margin:2px;
+
+}
+
+/*==================================================
+                    Pie de Pagina
+==================================================*/
+
+#footer{
+
+    background:linear-gradient(
+            90deg,
+            #37B5FF,
+            #5271FF,
+            #8256FF);
+
+    color:white;
+
+    padding:25px 0;
+
+    margin-top:50px;
+
+}
+
+#footer h5{
+
+    font-weight:700;
+
+    margin-bottom:5px;
+
+}
+
+#footer small{
+
+    color:white;
+
+}
